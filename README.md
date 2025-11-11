@@ -1,4 +1,4 @@
-# 🧾 PHP Payroll Lab
+# 🧾 PHP Payroll 
 
 This is a simple **PHP + MySQL** project built for a lab activity demonstrating basic database operations — **Create, Read, Update, and Delete (CRUD)**.  
 It manages employee records in a `payroll` database using a table named `Employee`.
